@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.7.6](https://github.com/air-hand-org/jobdeck-actions/compare/v1.7.5...v1.7.6) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** update jdx/mise-action action to v5.4.0 ([#106](https://github.com/air-hand-org/jobdeck-actions/issues/106)) ([3207c4c](https://github.com/air-hand-org/jobdeck-actions/commit/3207c4c1cc6e6eff3af6767cd02931d8819e33c0))
+* **deps:** update jdx/mise-action action to v5.5.0 ([#108](https://github.com/air-hand-org/jobdeck-actions/issues/108)) ([07939a9](https://github.com/air-hand-org/jobdeck-actions/commit/07939a95bdf6d47b607855c6ccec1b97c4c229b5))
+
 ## [1.7.5](https://github.com/air-hand-org/jobdeck-actions/compare/v1.7.4...v1.7.5) (2026-11-30)
 
 
