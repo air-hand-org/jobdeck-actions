@@ -1,5 +1,23 @@
 # Changelog
 
+## [1.7.6](https://github.com/air-hand-org/jobdeck-actions/compare/v1.7.5...v1.7.6) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update aquaproj/aqua-installer action to v4.2.0 ([#110](https://github.com/air-hand-org/jobdeck-actions/issues/110)) ([1c355fd](https://github.com/air-hand-org/jobdeck-actions/commit/1c355fd4c0a4c7b1a691499ed677fc76e53a69b4))
+* **deps:** update aquaproj/aqua-installer action to v4.2.1 ([#115](https://github.com/air-hand-org/jobdeck-actions/issues/115)) ([331218f](https://github.com/air-hand-org/jobdeck-actions/commit/331218fe4ac85861ead9d54efda8743c0b6304f9))
+* **deps:** update github/codeql-action action to v4.39.6 ([#114](https://github.com/air-hand-org/jobdeck-actions/issues/114)) ([9208659](https://github.com/air-hand-org/jobdeck-actions/commit/9208659c910c179319460b4eed5df8d7c67c9e9b))
+* **deps:** update github/codeql-action action to v4.39.7 ([#124](https://github.com/air-hand-org/jobdeck-actions/issues/124)) ([960da4d](https://github.com/air-hand-org/jobdeck-actions/commit/960da4de2a4c5bc5d8b339697abce6bef07cda8d))
+* **deps:** update googleapis/release-please-action action to v5.0.1 ([#111](https://github.com/air-hand-org/jobdeck-actions/issues/111)) ([37d34c2](https://github.com/air-hand-org/jobdeck-actions/commit/37d34c279a32a0d6d6dfe1a98f553f0e24ccff92))
+* **deps:** update googleapis/release-please-action action to v5.0.2 ([#116](https://github.com/air-hand-org/jobdeck-actions/issues/116)) ([7328dc8](https://github.com/air-hand-org/jobdeck-actions/commit/7328dc80a81f7aaa790e1d88bdc370d5b4d767a9))
+* **deps:** update googleapis/release-please-action action to v5.0.3 ([#125](https://github.com/air-hand-org/jobdeck-actions/issues/125)) ([24bec68](https://github.com/air-hand-org/jobdeck-actions/commit/24bec68e349756cf88c28ba845faaf1e0259abf1))
+* **deps:** update jdx/mise-action action to v5.4.0 ([#106](https://github.com/air-hand-org/jobdeck-actions/issues/106)) ([3207c4c](https://github.com/air-hand-org/jobdeck-actions/commit/3207c4c1cc6e6eff3af6767cd02931d8819e33c0))
+* **deps:** update jdx/mise-action action to v5.5.0 ([#108](https://github.com/air-hand-org/jobdeck-actions/issues/108)) ([07939a9](https://github.com/air-hand-org/jobdeck-actions/commit/07939a95bdf6d47b607855c6ccec1b97c4c229b5))
+* **deps:** update jdx/mise-action action to v5.6.0 ([#112](https://github.com/air-hand-org/jobdeck-actions/issues/112)) ([c421f74](https://github.com/air-hand-org/jobdeck-actions/commit/c421f747370c3c80714042f142a2b42f773f1e37))
+* **deps:** update jdx/mise-action action to v5.6.1 ([#122](https://github.com/air-hand-org/jobdeck-actions/issues/122)) ([bcb5a33](https://github.com/air-hand-org/jobdeck-actions/commit/bcb5a33f3edb897d8ed744ed3d2524a1f82f350c))
+* **deps:** update jdx/mise-action action to v5.6.2 ([#127](https://github.com/air-hand-org/jobdeck-actions/issues/127)) ([9ac3717](https://github.com/air-hand-org/jobdeck-actions/commit/9ac37177af09a6f02a492aaf2e7413c83b3cb5a6))
+
 ## [1.7.5](https://github.com/air-hand-org/jobdeck-actions/compare/v1.7.4...v1.7.5) (2026-11-30)
 
 
